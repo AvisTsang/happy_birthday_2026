@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday to you </title>
+    <link rel="stylesheet" href= "birthday.css">
+</head>
+<body class = "light_mode">
+    
+
+    <audio id="theme_music" src="sounds/super_mario_theme.mp3"></audio>
+
+    <div class="gift_box_container">
+        <p id="gift_text">Oh , there is a gift!</p>
+        <img id= "gift_box" src="assets/gift_box_closed.png" alt="gift_box">
+    </div>
+
+    <div class="card_container">
+        <audio id="surprise_music" src="sounds/surprise.mp3"></audio>
+        <p class="card_text">Oh , there's a card</p>
+        <img src="assets/card.png" id ="card" alt="card">
+        <div id="typing_text">Surprise !!! </div>
+        <button id="next_btn" class="next_btn" >
+        <img src="assets/next_btn_design_2.png" alt="next_btn">
+        </button>
+    </div>
+
+    <div class="light_bulb_container">
+        <audio id="power_off" src="sounds/power_off.mp3"></audio>
+        <audio id="light_on" src="sounds/light_on.mp3"></audio>
+        <p class="light_bulb_text">Arrrrr, what happened?</p>
+        <img src="assets/light_bulb_off.png" id = "light_bulb_off" alt="light_bulb_off">
+    </div>
+
+    <div class="bday_cake_container">
+        <audio id="birthday_song" src="sounds/happy_birthday_guitar.mp3"></audio>
+        <p class = "cake_text">Make a wish and blow out or tap the candles</p>
+        <div class="bday_cake">
+            <img id="cake_img" src="assets/cake_frame_1.png" alt="" srcset="">
+        </div>
+    </div>
+
+    <script src="birthday.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Ubuntu:wght@300;400;500;700&family=VT323&display=swap');
+
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body.light_mode{
+    background-color: rgb(0, 18, 48);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Pixelify Sans";
+    
+}
+
+
+
+@keyframes light_up{
+
+    0%{
+        background-color: rgb(151, 189, 255);
+        opacity: 0.2;
+    }
+
+    40%{
+        opacity: 1;
+    }
+
+    100%{
+        background-color:  rgb(0, 18, 48);
+        opacity: 1;
+    }
+
+}
+
+body.dark_mode{
+    background-color: black;
+}
+
+
+.gift_box_container p{
+
+    color : white;
+    font-size: 40px;
+    margin-bottom: 80px;
+}
+
+.gift_box_container {
+    /* display: none; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+
+.gift_box_container img {
+    cursor : pointer;
+    width: 200px;
+    transition: width 0.3s ease, opacity 0.3s ease;
+}
+
+.card_container {
+
+    position: relative;
+    width: 600px;
+    display: none;
+    /* display: block; */
+    /* opacity: 0; */
+    /* transform: scale(0); */
+    /* transform: scale(1); */
+    transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) ,scale 0.375s ease;
+}
+
+.card_container img {
+    width: 100%;
+    object-fit: cover;
+    height: auto;
+}
+
+.card_container.show {
+    animation : flyout 1.5s ease forwards;
+}
+
+.card_text{
+    text-align: center;
+    display: block;
+    color : white;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+@keyframes flyout{
+
+    0%{
+        transform: translate(0,0) scale(0.2);
+        opacity: 0;
+    }
+
+    50%{
+        transform : scale(1.2);
+        opacity: 1;
+    }
+
+    100%{
+        opacity: 1;
+    }
+
+}
+
+
+
+.card_container #typing_text {
+    position: absolute;
+    top: 120px;
+    left: 50px;
+    color: black;
+    font-family: "Pixelify Sans";
+    font-size: 40px;
+    font-weight: 500;
+    min-height: 60px;
+    max-width: 80%;
+}
+
+
+
+.next_btn{
+    cursor:pointer;
+    position : absolute ;
+    bottom : 20px;
+    right : 20px;
+    background: none;
+    border : none;
+    display : flex ;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+.next_btn img{
+
+    width : 150px;
+    object-fit: cover;
+
+}
+
+.next_btn:hover {
+
+    transform: scale(1.05);
+}
+
+.next_btn:active {
+    transform: scale(0.95);
+}
+
+.show {
+    display: block;
+    opacity: 1;
+    transform: scale(1);
+}
+
+.next_btn.show {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.hide {
+    display: none;
+}
+
+.cursor {
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0%, 50% {
+        opacity: 1;
+    }
+    51%, 100% {
+        opacity: 0;
+    }
+}
+
+.light_bulb_container{
+    display: none;
+    width : 100vw;
+    height : 100vh;
+    /* display: flex; */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap : 30px;
+}
+
+#light_bulb_off{
+    width : 150px;
+    opacity: 30%;
+}
+
+.light_bulb_text{
+    color:white;
+    font-size: 40px;
+}
+
+.bday_cake_container{
+    display: none;
+    /* display: flex; */
+    width : 60%;
+}
+
+.bday_cake_container.show{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width : 60%;
+    animation : fade_in 1.2s ease forwards;
+}
+
+@keyframes fade_in{
+
+    0%{
+        opacity: 0;
+    }
+
+    40%{
+        transform: scale(1.2);
+        opacity: 1;
+    }
+
+    60%{
+        transform: scale(1.2);
+        opacity: 0.8;
+    }
+
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.bday_cake img{
+    width : 250px;
+    height : 250px;
+}
+
+.cake_text{
+    text-align: center;
+    text-wrap: wrap;
+    color : yellow;
+    font-size: 30px;
+    padding : 50px 0px;
+}
+
+.bday_cake{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
