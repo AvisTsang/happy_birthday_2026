@@ -10,6 +10,14 @@ const light_bulb_container = document.querySelector(".light_bulb_container");
 const theme_music = document.getElementById("theme_music")
 document.body.addEventListener("click",play_theme_music);
 
+for (let i = 0 ; i < 100 ; i++){
+    const star = document.createElement("div");
+    star.className = "star";
+    star.style.top = Math.random()*window.innerHeight + "px";
+    star.style.left = Math.random()*window.innerWidth + "px";
+    document.body.appendChild(star);
+}
+
 function play_theme_music(){
 
     theme_music.muted = false;
