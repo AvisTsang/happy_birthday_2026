@@ -41,7 +41,12 @@ function open_gift(){
             setTimeout(() => {
                 gift_box.src = images[2];
                 gift_box.style.opacity = "1";
-                gift_box.style.width = "400px";
+                if (window.innerWidth > 500){
+                    gift_box.style.width = "400px";
+                }
+                else{
+                    gift_box.style.width = "300px";
+                }
             }, 1000);
 
             setTimeout(()=>{
@@ -68,7 +73,13 @@ gift_box.addEventListener("mouseover",()=>{
         setTimeout(() => {
             gift_box.src = images[1];
             gift_box.style.opacity = "1";
-            gift_box.style.width = "250px";
+            if (window.innerWidth > 500){
+                gift_box.style.width = "250px";
+
+            }
+            else{
+                gift_box.style.width = "150px";
+            }
         }, 150);
     }
 })
@@ -79,7 +90,14 @@ gift_box.addEventListener("mouseout",()=>{
         setTimeout(() => {
             gift_box.src = images[0];
             gift_box.style.opacity = "1";
-            gift_box.style.width = "200px";
+            if (window.innerWidth > 500){
+
+                gift_box.style.width = "200px";
+            }
+            else{
+                gift_box.style.width = "100px";
+
+            }
         }, 150);
     }
 })
@@ -259,7 +277,7 @@ async function startBlowDetection() {
             const average = sum / dataArray.length;
             
             // Threshold: adjust 150-200 for sensitivity (higher = harder to trigger)
-            const VOLUME_THRESHOLD = 150;
+            const VOLUME_THRESHOLD = 55;
             
             if (average > VOLUME_THRESHOLD && !blow_triggered) {
                 blow_triggered = true;
@@ -283,7 +301,7 @@ function blowOutCandles() {
     cake_img.src = "assets/cake_blow_out.png";
     bday_cake_container.classList.remove("show");
     bday_cake_container.classList.add("show");
-    cake_text.innerHTML = "Happy birthday to someone who never stops being amazing. <br> May you have the best birthday ever!";
+    cake_text.innerHTML = "Happy birthday to someone who never stops being amazing. <br><br> May you have the best birthday ever!";
     // console.log("Candles blown out!");
 }
 
