@@ -23,10 +23,8 @@ function play_theme_music() {
     theme_music.muted = false;
     theme_music.loop = true;
     theme_music.play();
-    theme_music.volume = 0.3;
+    theme_music.volume = 0.2;
 }
-
-
 
 
 const surprise_music = document.getElementById("surprise_music");
